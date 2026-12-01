@@ -6,7 +6,7 @@
 
 </p>        
           
-# 💫 About Me           
+# 💫 About Me            
 
 - ☁️ Working as a ServiceNow Developer, exploring `ITSM`, `ITOM`, and `CMDB`.
 - 💻 Developing **MERN stack projects** focused on clean and scalable interfaces.    
